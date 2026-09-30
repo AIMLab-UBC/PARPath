@@ -1,0 +1,66 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Experiment tracking
+wandb/
+.wandb/
+neptune/
+
+# Training outputs
+logs/
+checkpoints/
+*.log
+*.out
+*.err
+
+# Data, graphs and model artefacts (regenerate locally; not redistributable)
+data/
+graph/
+patches/
+hovernet/
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.zip
+*.npy
+*.pkl
+inference_results/
+
+# Figures produced by plotting scripts
+figures/
+*.png
+*.svg
+*.pdf
+
+# Credentials — never commit
+.env
+*.env
+secrets/
+
+# R session artefacts
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

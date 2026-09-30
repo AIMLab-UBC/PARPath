@@ -1,0 +1,37 @@
+# Core deep learning stack
+#
+# This file contains only packages installable from PyPI, and the set below is
+# mutually consistent (verified by dependency resolution for Python 3.9-3.11
+# on Linux x86_64). Python 3.8 is NOT supported: numpy 1.26.4 requires >=3.9.
+#
+# Two dependencies CANNOT be installed from PyPI and are therefore listed in
+# README.md under "Installation" instead:
+#
+#   dgl==2.4.0+cu124   -> DGL's own wheel index (not on PyPI)
+#   histocartography   -> pins an ancient dgl; must be installed with --no-deps
+#
+# Install torch/torchvision first, using the index URL that matches your CUDA
+# toolkit (see README.md).
+
+torch==2.4.1
+torchvision==0.19.1
+
+# Scientific stack
+numpy==1.26.4
+scipy==1.11.4
+pandas==2.0.3
+scikit-learn==1.3.2
+scikit-image==0.22.0
+Pillow==10.4.0
+h5py==3.10.0
+
+# Neural network / analysis utilities
+einops==0.7.0
+lifelines==0.27.8
+
+# Progress bars and experiment tracking (optional)
+tqdm==4.66.4
+wandb==0.17.4
+
+# GPU monitoring via the pynvml interface
+nvidia-ml-py==12.535.133

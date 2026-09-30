@@ -1,0 +1,5 @@
+CENSORED_STATUS = 'censor'
+PARTIAL_STATUS = 'partial'
+OUTCOME_FILENAME = 'outcome.csv'
+CORE_ID_FILENAME = 'core_id.csv'
+INVALID_STUDY_IDS_FILENAME = 'invalid_study_ids.csv'
