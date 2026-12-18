@@ -43,9 +43,7 @@ This software builds on the open-source projects acknowledged below.
 If you use this code or model in your research, please cite the associated
 publication:
 
-> Deep learning-based analysis of routine histopathology slides predicts
-> response to PARP inhibitors in high-grade serous ovarian cancer.
-> *Nature Communications*.
+> Nakhli, R., Rhind, M., Leung, E. et al. Deep learning-based analysis of routine histopathology slides predicts response to PARP inhibitors in high grade serous ovarian cancer. Nat Commun 17, 11714 (2026). https://doi.org/10.1038/s41467-026-79239-5
 
 ---
 
